@@ -531,7 +531,7 @@
 
     - name: Run system updates (noninteractive)
       shell: |
-        DEBIAN_FRONTEND=noninteractive apt-get dist-upgrade -y \
+        DEBIAN_FRONTEND=noninteractive apt-get upgrade -y \
           -o Dpkg::Options::="--force-confold" \
           -o Dpkg::Options::="--force-confdef" 2>&1 | \
           grep -v "debconf: unable" || true
